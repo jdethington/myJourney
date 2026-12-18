@@ -10,7 +10,7 @@ My main project is [Home Climate v2](https://github.com/jdethington/home-climate
 
 ## Completed technical courses
 
-Introduction to Programming, Programming with Functions, Programming with Classes, Programming with Data Structures, Introduction to Databases, PC Hardware Technician, Web Fundamentals, Dynamic Web Fundamentals, Web Frontend Development I and II, Web Backend Development, Web Services, and Web Full-Stack Development.
+Introduction to Programming, Programming with Functions, Programming with Classes, Programming with Data Structures, Introduction to Databases, PC Hardware Technician, Web Fundamentals, Dynamic Web Fundamentals, Web Frontend Development I and II, Web Backend Development, Web Services, Web Full-Stack Development, and Software Testing.
 
 ## Other work
 
