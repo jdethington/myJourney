@@ -6,232 +6,196 @@
 
 /* ******************** SITE WIDE ******************** */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Roboto", sans-serif;
-    color: black;
-
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  color: black;
 }
 
 :root {
-    /* Secondary Colors */
-    --secondary-0: #001a66;
-    --secondary-100: #0033cc;
-    --secondary-200: #3366ff;
-    --secondary-300: #99b3ff;
-    --secondary-400: #ccd9ff;
+  /* Secondary Colors */
+  --secondary-0: #001a66;
+  --secondary-100: #0033cc;
+  --secondary-200: #3366ff;
+  --secondary-300: #99b3ff;
+  --secondary-400: #ccd9ff;
 
+  --background-color-dark: #333;
+  --background-color-light: #ccc;
 
-    --background-color-dark: #333;
-    --background-color-light: #ccc;
+  --font-color-light: #ddd;
+  --font-color-dark: #3d405b;
 
-    --font-color-light: #ddd;
-    --font-color-dark: #3D405B;
-
-    --hover: #FFA600;
-    --hover-light: #FFA6007F;
-    --wayFinding: #eee;
+  --hover: #ffa600;
+  --hover-light: #ffa6007f;
+  --wayFinding: #eee;
 }
 
 /* ******************** HEADER ******************** */
 header {
-    display: grid;
-    grid-template-columns: 30px auto;
-    /* grid-template-columns: 30px auto 44px; */
-    padding: 5px 2px 0.5rem 0.5rem;
-    align-items: end;
-    border-bottom: solid 1px var(--background-color-light);
-    gap: 0.5rem;
+  display: grid;
+  grid-template-columns: 30px auto;
+  padding: 5px 2px 0.5rem 0.5rem;
+  align-items: end;
+  border-bottom: solid 1px var(--background-color-light);
+  gap: 0.5rem;
 
-    & img {
-        display: block;
-        width: 100%;
-        /* width: 26px; */
-        height: auto;
-        padding-bottom: 0.5rem;
-    }
+  & img {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding-bottom: 0.5rem;
+  }
 }
-
-/* ******************** HAMBURGER ******************** */
-/* .hamburger {
-    background: none;
-    border: none;
-    color: var(--font-color-dark);
-    cursor: pointer;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-
-
-    &::before {
-        content: "\2630";
-        font-size: 2.25rem;
-    }
-
-    &.show::before {
-        content: "\00D7";
-    }
-} */
-
-/* ******************** NAVIGATION ******************** */
-/* .nav {
-    display: none;
-
-    &.show {
-        display: block;
-    }
-
-    & ul {
-        list-style-type: none;
-    }
-
-    & a {
-        display: block;
-        padding: .82rem 10px;
-        color: var(--font-color-dark);
-        text-decoration: none;
-        border-bottom: solid 1px var(--background-color-light);
-        text-align: center;
-
-        transition: background-color 0.5s ease;
-
-        &:hover {
-            background-color: var(--hover-light);
-        }
-
-    }
-} */
 
 /* ******************** FOOTER ******************** */
 footer {
-    text-align: center;
-    background-color: var(--background-color-light);
+  text-align: center;
+  background-color: var(--background-color-light);
 }
 
 .social {
-    padding: 1rem 0 0 0;
+  padding: 1rem 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+
+  & a {
     display: flex;
     justify-content: center;
-    gap: 0.5rem;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    border: var(--background-color-light) solid 1px;
+    border-radius: 4px;
 
-    & a {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 44px;
-        height: 44px;
-        border: var(--background-color-light) solid 1px;
-        border-radius: 4px;
+    transition: background-color 0.25s ease;
 
-        transition: background-color 0.25s ease;
-
-        &:hover {
-            background-color: var(--hover-light);
-        }
+    &:hover {
+      background-color: var(--hover-light);
     }
+  }
 
-    & img {
-        width: 33px;
-        height: 33px;
-    }
+  & img {
+    width: 33px;
+    height: 33px;
+  }
 }
 
 .date {
-    /* background-color: var(--background-color-light); */
-    padding: 1rem 0;
-    line-height: 1.5;
+  padding: 1rem 0;
+  line-height: 1.5;
 }
 
 /* ******************** MAIN ******************** */
 /* normalize <a> tags */
 a {
-    text-decoration: none;
-    color: var(--font-color-dark);
+  text-decoration: none;
+  color: var(--font-color-dark);
 }
 
 main {
-    display: grid;
+  display: grid;
 }
 
 dialog,
 section {
-    margin: 1rem 0.5rem;
+  margin: 1rem 0.5rem;
+  border: 1px solid var(--background-color-dark);
+  box-shadow: 1px 3px 3px var(--background-color-dark);
+  border-radius: 0.5rem;
+  overflow: hidden;
+
+  & h2,
+  h3,
+  div,
+  p {
+    padding: 0.5rem;
+    line-height: 1.5;
+  }
+
+  & button.button-selected {
+    background-color: var(--secondary-300);
+  }
+
+  & h2,
+  h3 {
+    background-color: var(--secondary-300);
+    text-align: center;
+  }
+
+  & button {
+    padding: 0.7rem;
+    border-radius: 0.5rem;
+    box-shadow: 1px 2px 2px var(--background-color-dark);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+
+    &:hover {
+      background-color: var(--hover-light);
+    }
+  }
+
+  /* ----- Course Web Pages ----- */
+  & div.course-page {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 8px;
+    text-align: center;
+
+    & a {
+      width: 100%;
+      /* max-width: 250px; */
+      min-width: 115px;
+      padding: 0.65rem 1.5rem;
+      background-color: var(--wayFinding);
+      border-radius: 0.5rem;
+      border: 1px solid var(--background-color-dark);
+      box-shadow: 1px 2px 2px var(--background-color-dark);
+      font-weight: bold;
+      transition: background-color 0.5s ease;
+
+      &:hover {
+        background-color: var(--hover-light);
+      }
+    }
+  }
+
+  /* ----- Certificate Info ----- */
+  & div.cert-info {
+    margin: 0 0.5rem 0.5rem;
+    padding: 0;
     border: 1px solid var(--background-color-dark);
     box-shadow: 1px 3px 3px var(--background-color-dark);
     border-radius: 0.5rem;
     overflow: hidden;
-
-    & h2,
-    h3,
-    div,
-    p {
-        padding: 0.5rem;
-        /* line-height: 3.25; */
-        line-height: 1.5;
-    }
-
-    & button.button-selected {
-        background-color: var(--secondary-300);
-    }
-
-    & h2,
-    h3 {
-        background-color: var(--secondary-300);
-        text-align: center;
-    }
-
-    & button {
-        padding: 0.7rem;
-        border-radius: 0.5rem;
-        box-shadow: 1px 2px 2px var(--background-color-dark);
-        font-size: 1rem;
-        cursor: pointer;
-        transition: background-color 0.5s ease;
-
-        &:hover {
-            background-color: var(--hover-light);
-        }
-    }
-
-    /* -----  ----- */
-    & div.course-page {
-        display: flex;
-        justify-content: space-evenly;
-        gap: 8px;
-        text-align: center;
-
-        & a {
-            width: 100%;
-            max-width: 250px;
-            min-width: 115px;
-            padding: .65rem 1.5rem;
-            background-color: var(--background-color-light);
-            border-radius: 0.5rem;
-            font-weight: bold;
-        }
-        
-    }
-
-
+  }
+  & ul {
+    padding-left: 1rem;
+    line-height: 1.5;
+  }
 }
 
 div.cert-card,
 div.course-card {
-    display: grid;
-    gap: 0.5rem;
+  display: grid;
+  gap: 0.5rem;
 }
 
 dialog {
-    /* margin: auto; */
-    margin: 0.75rem;
-    max-width: 600px;
+  margin: 0.75rem;
+  max-width: 600px;
 
-    & button {
-        position: absolute;
-        top: 3px;
-        right: 3px;
-    }
+  & button {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+  }
 
-    &::backdrop {
-        background-color: #001a66aa;
-    }
+  &::backdrop {
+    background-color: #001a66aa;
+  }
 }

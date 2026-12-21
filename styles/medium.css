@@ -1,51 +1,37 @@
 @media only screen and (min-width: 38rem) {
-    /* 38rem == 608px */
-    /* 35rem == 560px */
+  /* 38rem == 608px */
+  /* 35rem == 560px */
 
-    header,
-    main,
-    nav,
-    footer {
-        /* 75rem == 1200px */
-        max-width: 75rem;
-        margin: 0 auto;
+  header,
+  main,
+  nav,
+  footer {
+    max-width: 75rem;
+    margin: 0 auto;
+  }
+
+  /* ******************** FOOTER ******************** */
+  footer div {
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  /* ******************** CARDS ******************** */
+  div.cert-card,
+  div.course-card {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  dialog {
+    margin: 0.75rem auto;
+  }
+
+  /* ----- Course Web Pages ----- */
+  section {
+    & div.course-page {
+      & a {
+        max-width: 250px;
+      }
     }
-
-    /* ******************** NAVIGATION ******************** */
-    /* header {
-        grid-template-columns: 30px auto;
-    }
-
-    .hamburger {
-        display: none;
-    }
-
-    .nav {
-        display: block;
-
-        & ul {
-            display: flex;
-        }
-
-        & a {
-            border: none;
-        }
-    } */
-
-    /* ******************** FOOTER ******************** */
-    footer div {
-        display: flex;
-        justify-content: space-evenly;
-    }
-
-    /* ******************** CARDS ******************** */
-    div.cert-card,
-    div.course-card {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    dialog {
-        margin: 0.75rem auto;
-    }
-
+  }
 }
